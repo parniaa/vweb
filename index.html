@@ -5,17 +5,33 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Armin Parnia is a senior software engineer with experience in restaurant ordering, lending, and business intelligence software."
+      content="Armin Parnia is a senior software engineer at Recipe Unlimited building restaurant ordering websites and kiosks with Vue, React, and Express. Portfolio, experience, and iOS apps."
     />
+    <meta name="author" content="Armin Parnia" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://arminparnia.com/" />
     <meta name="theme-color" content="#0f1412" />
+    <meta property="og:site_name" content="Armin Parnia" />
     <meta property="og:title" content="Armin Parnia | Senior Software Engineer" />
     <meta
       property="og:description"
-      content="Armin Parnia is a senior software engineer with experience in restaurant ordering, lending, and business intelligence software."
+      content="Armin Parnia is a senior software engineer at Recipe Unlimited building restaurant ordering websites and kiosks with Vue, React, and Express."
     />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://parniaa.github.io/vweb/" />
-    <meta property="og:image" content="https://parniaa.github.io/vweb/assets/images/armin-portrait.jpg" />
+    <meta property="og:type" content="profile" />
+    <meta property="profile:first_name" content="Armin" />
+    <meta property="profile:last_name" content="Parnia" />
+    <meta property="og:url" content="https://arminparnia.com/" />
+    <meta property="og:image" content="https://arminparnia.com/assets/images/armin-portrait.jpg" />
+    <meta property="og:image:alt" content="Portrait of Armin Parnia" />
+    <meta property="og:image:width" content="1600" />
+    <meta property="og:image:height" content="2134" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Armin Parnia | Senior Software Engineer" />
+    <meta
+      name="twitter:description"
+      content="Armin Parnia is a senior software engineer at Recipe Unlimited building restaurant ordering websites and kiosks with Vue, React, and Express."
+    />
+    <meta name="twitter:image" content="https://arminparnia.com/assets/images/armin-portrait.jpg" />
 
     <title>Armin Parnia | Senior Software Engineer</title>
 
@@ -41,31 +57,61 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Armin Parnia",
-        "jobTitle": "Senior Software Engineer",
-        "email": "mailto:parniaa@gmail.com",
-        "url": "https://parniaa.github.io/vweb/",
-        "sameAs": [
-          "https://github.com/parniaa",
-          "https://www.linkedin.com/in/arminparnia/"
-        ],
-        "alumniOf": [
-          "Delft University of Technology",
-          "Lighthouse Labs",
-          "Azad University"
-        ],
-        "knowsAbout": [
-          "JavaScript",
-          "Vue.js",
-          "React",
-          "Express",
-          "HTML",
-          "CSS",
-          "Python",
-          "E-commerce",
-          "Web analytics",
-          "Microservices"
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://arminparnia.com/#website",
+            "url": "https://arminparnia.com/",
+            "name": "Armin Parnia",
+            "inLanguage": "en",
+            "publisher": { "@id": "https://arminparnia.com/#person" }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://arminparnia.com/#profilepage",
+            "url": "https://arminparnia.com/",
+            "name": "Armin Parnia | Senior Software Engineer",
+            "isPartOf": { "@id": "https://arminparnia.com/#website" },
+            "mainEntity": { "@id": "https://arminparnia.com/#person" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://arminparnia.com/#person",
+            "name": "Armin Parnia",
+            "givenName": "Armin",
+            "familyName": "Parnia",
+            "jobTitle": "Senior Software Engineer",
+            "worksFor": {
+              "@type": "Organization",
+              "name": "Recipe Unlimited",
+              "url": "https://www.recipeunlimited.com/"
+            },
+            "email": "mailto:parniaa@gmail.com",
+            "url": "https://arminparnia.com/",
+            "image": "https://arminparnia.com/assets/images/armin-portrait.jpg",
+            "sameAs": [
+              "https://github.com/parniaa",
+              "https://www.linkedin.com/in/arminparnia/"
+            ],
+            "alumniOf": [
+              { "@type": "CollegeOrUniversity", "name": "Delft University of Technology" },
+              { "@type": "EducationalOrganization", "name": "Lighthouse Labs" },
+              { "@type": "CollegeOrUniversity", "name": "Azad University" }
+            ],
+            "knowsAbout": [
+              "JavaScript",
+              "Vue.js",
+              "React",
+              "Express",
+              "HTML",
+              "CSS",
+              "Python",
+              "E-commerce",
+              "Web analytics",
+              "Microservices",
+              "iOS apps"
+            ]
+          }
         ]
       }
     </script>
