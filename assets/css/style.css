@@ -570,6 +570,18 @@ p {
   --app-glow: rgba(231, 177, 95, 0.16);
 }
 
+.app-card:nth-child(4) {
+  --app-glow: rgba(255, 143, 171, 0.15);
+}
+
+.app-card:nth-child(5) {
+  --app-glow: rgba(120, 180, 255, 0.16);
+}
+
+.site-card {
+  grid-template-rows: auto auto auto 1fr auto;
+}
+
 .btn.app-link {
   justify-self: start;
   max-width: 100%;
@@ -868,6 +880,12 @@ p {
 
   .nav-links {
     gap: 3px;
+  }
+
+  /* Six nav links overflow the header at this width with the default padding. */
+  .nav-links a {
+    padding: 0 5px;
+    font-size: 13px;
   }
 }
 
