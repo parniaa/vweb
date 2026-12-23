@@ -1,0 +1,17 @@
+:root { --ink:#1c0f33; --lime:#dfff4f; --lilac:#c7b5ff; --tangerine:#ff6a3d; --paper:#ece6ff; }
+* { box-sizing:border-box; margin:0; }
+body { background:var(--paper); color:var(--ink); font:18px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+a { color:inherit; text-underline-offset:3px; }
+header, footer, main { max-width:820px; margin:0 auto; padding:24px; }
+header, footer { display:flex; flex-wrap:wrap; gap:12px 22px; align-items:center; font-weight:700; }
+header .brand { display:flex; gap:12px; align-items:center; margin-right:auto; text-decoration:none; font-size:22px; font-weight:900; }
+header img { width:44px; height:44px; border-radius:11px; }
+h1 { font-size:clamp(42px,9vw,84px); line-height:1; letter-spacing:-.04em; font-weight:900; margin:28px 0 20px; }
+h2 { font-size:26px; line-height:1.2; letter-spacing:-.02em; font-weight:900; margin:0 0 10px; }
+.lead { font-size:22px; line-height:1.5; margin-bottom:32px; }
+section { background:#fff; border-radius:28px; padding:28px; margin:16px 0; }
+section.lime { background:var(--lime); } section.ink { background:var(--ink); color:#fff; } section.tangerine { background:var(--tangerine); } section.lilac { background:var(--lilac); }
+section p + p, section ul + p, section p + ul { margin-top:12px; }
+ul { padding-inline-start:22px; } li { margin:6px 0; }
+mark { background:var(--lime); color:var(--ink); border-radius:.2em; padding:0 .15em; }
+footer { font-size:15px; font-weight:500; padding-bottom:48px; }
